@@ -1,2 +1,3 @@
-# simple-task-repo-one
-Simple public repository for GitHub task
+# Simple Task Repo One
+
+This is a basic public repository created to complete a GitHub task requirement.
